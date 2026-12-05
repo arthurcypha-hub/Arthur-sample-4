@@ -1,0 +1,35 @@
+/* ATN — Arthur Trading Network Custom Background Styles */
+.atn-hero-bg {
+  background-image:
+    linear-gradient(90deg, rgba(4, 16, 36, 0.92) 0%, rgba(7, 27, 58, 0.78) 55%, rgba(7, 27, 58, 0.65) 100%),
+    url('../images/hero-bg.jpg');
+  background-size: cover;
+  background-position: center right;
+  background-repeat: no-repeat;
+}
+
+.atn-network-bg {
+  background-image:
+    linear-gradient(135deg, rgba(4, 16, 36, 0.90) 0%, rgba(7, 27, 58, 0.82) 100%),
+    url('../images/network-bg.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.atn-dashboard-bg {
+  background-image:
+    linear-gradient(180deg, rgba(241, 245, 249, 0.94) 0%, rgba(241, 245, 249, 0.90) 100%),
+    url('../images/dashboard-bg.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.atn-dark-card-bg {
+  background-image:
+    linear-gradient(135deg, rgba(7, 27, 58, 0.92) 0%, rgba(15, 23, 42, 0.88) 100%),
+    url('../images/dashboard-bg.jpg');
+  background-size: cover;
+  background-position: center;
+}
